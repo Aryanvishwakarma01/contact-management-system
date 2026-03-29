@@ -2,6 +2,7 @@
     <h2>All Contacts</h2>
     
     <div class="table-container">
+        
         <table>
             <thead>
                 <tr>
@@ -17,8 +18,8 @@
                     <td>{{ contact.email }}</td>
                     <td>{{ contact.phone }}</td>
                     <td class="actions">
-                        <button class="edit-btn">Edit</button>
-                        <button class="delete-btn">Delete</button>
+                        <button class="edit-btn" (click)="updateContact(contact)">Edit</button>
+                        <button class="delete-btn" (click)="deleteContact(contact.id)">Delete</button>
                     </td>
                 </tr>
             </tbody>

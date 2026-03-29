@@ -16,6 +16,9 @@ export const routes: Routes = [
     },
     {
         path:'all-contacts', component: AllContacts
+    },
+    {
+        path:'add-contact/:id', component: AddContact
     }
 
 ];
