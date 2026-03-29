@@ -1,0 +1,31 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Aryan Sharma",
+      "email": "aryan.sharma@example.com",
+      "phone": "+91-9876543210",
+      "address": "Mohali, Punjab, India",
+      "company": "Tech Solutions Pvt Ltd",
+      "favorite": true
+    },
+    {
+      "id": 2,
+      "name": "Riya Verma",
+      "email": "riya.verma@example.com",
+      "phone": "+91-9123456780",
+      "address": "Chandigarh, India",
+      "company": "Creative Minds",
+      "favorite": false
+    },
+    {
+      "id": 3,
+      "name": "Karan Mehta",
+      "email": "karan.mehta@example.com",
+      "phone": "+91-9988776655",
+      "address": "Delhi, India",
+      "company": "Startup Hub",
+      "favorite": false
+    }
+  ]
+}

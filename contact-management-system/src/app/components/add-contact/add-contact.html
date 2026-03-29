@@ -1,0 +1,13 @@
+<section>
+    <div>
+        <h2>Add New Contact</h2>
+        
+        <form [formGroup]="contactForm" (ngSubmit)="addContact()">
+            <input type="text" placeholder="Name" formControlName="name">
+            <input type="tel" placeholder="Phone" formControlName="phone">
+            <input type="email" placeholder="Email" formControlName="email">
+            <button type="submit">Add Contact</button>
+        </form>
+
+    </div>
+</section>
